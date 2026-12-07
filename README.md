@@ -48,7 +48,7 @@ NumBlick is your personal gym for the brain! 🧠 Practice mental mathematics, l
 | ⏱️ **Speed Training** | Timed quizzes with saved best times and progress |
 | 🌍 **14 Languages** | Full multilingual UI (including the Formula reference) and localized home-screen description |
 | 🎨 **Custom Themes** | Light/dark mode plus **5 accent colors** |
-| 📱 **Offline First** | Themes, language, Pro demo status, and practice history stay on-device |
+| 📱 **Offline First** | Themes, language,  and practice history stay on-device |
 | 🔄 **In-App Updates** | Check for new signed releases, download the APK, and launch Android's installer |
 | 🚫 **Zero Tracking** | No accounts, ads, analytics, or trackers |
 
@@ -127,7 +127,7 @@ Math Gym works without an account or backend:
 - 🌐 **Minimal network use:** Internet access is used only for update checks and APK downloads you start.
 - 🚫 **No ads, analytics, trackers, or sign-ups.**
 - 🔐 **Android backup disabled:** Prevents stale settings or practice history from returning on device restore.
-- 🧪 **Pro status:** Local demo unlock only in this build—no payment is processed and no server-side entitlement check runs.
+.
 
 ---
 
