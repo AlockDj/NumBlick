@@ -1,5 +1,6 @@
-# 🧠 NumBLick
-
+<p align="center">
+  # 🧠 NumBLick
+</p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Train+Your+Brain+%F0%9F%92%AA;Master+Mental+Math+%E2%9A%A1;96+Math+Formulas+%F0%9F%93%96;Practice.+Improve.+Repeat.+%F0%9F%8F%86" alt="Animated Math Gym tagline" />
 </p>
@@ -89,7 +90,7 @@ English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, P
 </p>
 
 1. Open the [latest release](../../releases/latest).
-2. Download the universal APK (for example, `Math-Gym-1.0.2-release.apk`).
+2. Download the universal APK (for example, `NumBlickv1.3.0-release.apk`).
 3. Allow installation from your browser or file manager when Android prompts.
 4. Install and start your brain workout! 💪
 
