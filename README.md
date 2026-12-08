@@ -110,6 +110,7 @@ English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, P
  - New practice topics: **Time & distance** and **Time & work** (plus the earlier Percentage).
  - **Redesigned Practice dashboard**: compact hero, wrapped filter pills, scrollable topic chips, tidier progress cards, and Ask AI moved into the app bar so it no longer overlaps Start.
 ---
+V1.3.0
 
 ## 🔒 Privacy First
 
