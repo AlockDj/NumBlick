@@ -104,19 +104,11 @@ English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, P
 
 ## 🆕 What's New
 
-### Latest Update — Formula Reference 📖
-- 🏠 **Home screen Formulas card:** Added a full-width, theme-aware **Formulas** entry card directly below the daily math fact.
-- 📖 **96-Formula Reference Page:** Browse **96 formulas across 9 categories** (*Arithmetic, Algebra, Geometry, Trigonometry, Coordinate Geometry, Calculus, Statistics, Probability, and Sequences & Series*).
-- 🔍 **Instant Search & Category Chips:** Filter by category chips or search across formula title, expression, description, and worked example with a dedicated empty search state.
-- 💡 **Worked Examples & Clipboard Copy:** Expandable worked examples and one-tap copy to clipboard with confirmation toast/snackbar.
-- 🌍 **14-Language Localization & Tests:** Localized Formula UI across all 14 languages, backed by automated tests for formula data, filtering, page interaction, and home navigation.
-
-### Version 1.0.2 (`1.0.2+3`)
-- 🔄 **In-app updates:** Check for updates, download the signed APK, and open Android's installer without leaving the app.
-- ℹ️ **New About screen:** View app version, privacy/local-data details, update checks, and open-source licenses.
-- 🌍 **Localized home-screen description:** Added a localized description directly below the home-screen title.
-- 🎨 **UI & text polish:** Refined screen copy, removed personal/indie-developer messaging from the Pro screen, and bumped version to `1.0.2+3`.
-
+**Online Duel**: race a friend on two phones through a free, zero-setup relay
+** Shared seeded question generator so both players get identical questions.
+ **Sound effects** for correct/wrong answers, duels and finishes, with a Settings toggle.
+ - New practice topics: **Time & distance** and **Time & work** (plus the earlier Percentage).
+ - **Redesigned Practice dashboard**: compact hero, wrapped filter pills, scrollable topic chips, tidier progress cards, and Ask AI moved into the app bar so it no longer overlaps Start.
 ---
 
 ## 🔒 Privacy First
