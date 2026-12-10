@@ -1,5 +1,5 @@
 <h1 align="center">
-   🧠NumBLick v1.3.0
+   🧠NumBLick v1.4.0
 </h1>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Train+Your+Brain+%F0%9F%92%AA;Master+Mental+Math+%E2%9A%A1;96+Math+Formulas+%F0%9F%93%96;Practice.+Improve.+Repeat.+%F0%9F%8F%86" alt="Animated Math Gym tagline" />
