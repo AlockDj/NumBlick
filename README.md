@@ -51,7 +51,7 @@ NumBlick is your personal gym for the brain! 🧠 Practice mental mathematics, l
 | 🎨 **Custom Themes** | Light/dark mode plus **5 accent colors** |
 | 📱 **Offline First** | Themes, language,  and practice history stay on-device |
 | 🔄 **In-App Updates** | Check for new signed releases, download the APK, and launch Android's installer |
-| 🚫 **Zero Tracking** | No accounts, ads, analytics, or trackers |
+| 🚫 **Zero Tracking** | No ads, analytics, or trackers |
 
 ### 📖 Formula Reference (96 Formulas Across 9 Categories)
 
