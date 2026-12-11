@@ -90,7 +90,7 @@ English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, P
 </p>
 
 1. Open the [latest release](../../releases/latest).
-2. Download the universal APK (for example, `NumBlickv1.3.0-release.apk`).
+2. Download the universal APK (for example, `NumBlickv1.4.0-release.apk`).
 3. Allow installation from your browser or file manager when Android prompts.
 4. Install and start your brain workout! 💪
 
@@ -117,9 +117,9 @@ V1.3.0
 
 Math Gym works without an account or backend:
 
-- 📱 **Local storage only:** Theme, language, Pro demo status, and practice history are saved locally in `SharedPreferences`.
+- 📱 **Local storage only:** Theme, language, and practice history are saved locally in `SharedPreferences`.
 - 🌐 **Minimal network use:** Internet access is used only for update checks and APK downloads you start.
-- 🚫 **No ads, analytics, trackers, or sign-ups.**
+- 🚫 **No ads, analytics, or trackers**
 - 🔐 **Android backup disabled:** Prevents stale settings or practice history from returning on device restore.
 .
 
